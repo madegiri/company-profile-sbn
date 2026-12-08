@@ -29,7 +29,7 @@ class PublicLayoutComposer
             'siteName' => $company?->company_name ?: config('app.name'),
             'navBrands' => Brand::query()
                 ->orderBy('brand_name')
-                ->get(['id', 'slug', 'brand_name']),
+                ->get(['id', 'slug', 'brand_name', 'brand_logo']),
 
             'socialLabels' => [
                 'instagram' => 'Instagram',
